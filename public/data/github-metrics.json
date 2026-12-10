@@ -2,10 +2,10 @@
   "profile": {
     "username": "datacrash",
     "profileUrl": "https://github.com/datacrash",
-    "fetchedAt": "2026-12-09T14:31:57.433Z"
+    "fetchedAt": "2026-12-10T16:37:40.225Z"
   },
   "totals": {
-    "repositories": 20,
+    "repositories": 21,
     "stars": 2,
     "forks": 0,
     "openIssues": 0
@@ -13,7 +13,7 @@
   "languages": [
     {
       "name": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "name": "TypeScript",
@@ -64,6 +64,15 @@
       "updatedAt": "2021-12-29T05:32:19Z"
     },
     {
+      "name": "SaimoWin",
+      "description": null,
+      "url": "https://github.com/DataCrash/SaimoWin",
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "updatedAt": "2026-12-10T05:12:12Z"
+    },
+    {
       "name": "professional-hub",
       "description": null,
       "url": "https://github.com/DataCrash/professional-hub",
@@ -107,15 +116,6 @@
       "forks": 0,
       "language": "Vue",
       "updatedAt": "2026-06-19T17:37:17Z"
-    },
-    {
-      "name": "datacrash",
-      "description": "Profile repository for the DataCrash GitHub account.",
-      "url": "https://github.com/DataCrash/datacrash",
-      "stars": 0,
-      "forks": 0,
-      "language": "Other",
-      "updatedAt": "2026-05-25T03:31:40Z"
     }
   ]
 }
